@@ -82,7 +82,7 @@ C:\Python27\ArcGISx6410.6\python.exe -m pip install C:\Users\YOUR\_USER\_NAME\_H
 
 ## FTOT
 
-1. To install FTOT, navigate to the FTOT repository on GitHub: [https://github.com/VolpeUSDOT/FTOT](https://github.com/VolpeUSDOT/FTOT) NOTE—THE CURRENT LINK IS THE INTERNAL VERSION WHICH IS NOT AVAILABLE OUTSIDE VOLPE
+1. To install FTOT, navigate to the FTOT repository on GitHub: [https://github.com/VolpeUSDOT/FTOT-Public](https://github.com/VolpeUSDOT/FTOT-Public)
 2. If you already have experience with Git or GitHub, clone the repository using your preferred method (GitHub Desktop, command line, etc.). If you have no previous experience with GitHub, click the &#39;Clone or download&#39; dropdown and select &#39;Download Zip&quot;
 3. Unzip the contents into the following directory: C:/FTOT
 4. Once cloned/unzipped, the directory containing FTOT should look like the following:
