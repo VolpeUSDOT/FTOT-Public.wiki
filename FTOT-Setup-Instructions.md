@@ -1,0 +1,95 @@
+# FTOT Installation Guide
+
+The following guide walks the user through the steps needed to setup and install FTOT and its dependencies including the following:
+
+* ArcGIS 10.6.1 (includes a base installation of Python 2.7) and ArcGIS 10.6.1 Desktop Background Geoprocessing (separate installation)
+* Additional required Python modules
+* FTOT GitHub repository and quick start scenario/common data
+* Tableau Reader for viewing Tableau dashboard graphical outputs.  
+
+## ArcGIS 10.6.1
+
+Because ArcGIS is commercial, licensed software, the following installation instructions assume that A) You already have access to the software and B) You have a license to use the software. Volpe employees can contact Gary Baker ([gary.baker@dot.gov](mailto:gary.baker@dot.gov)) for access to the installation files and license information for ArcGIS and ArcGIS Desktop Background Geoprocessing. For non-Volpe employees, contact your system administrator about how to access and license ArcGIS in your organization.
+
+NOTE: Some of the pictures in this document are from installing version 10.4.1 but the process is essentially the same for 10.6.1.
+
+1. If this is the first time you are installing ArcGIS, or you are currently running version 10.1 or above, proceed to step 2. If you have ArcGIS version 10.0 or earlier uninstall it first.
+
+2. Right click on the ArcGIS Desktop installation exe provided and select &quot;run elevated&quot; or &quot;run as administrator&quot;.
+
+![](https://user-images.githubusercontent.com/18051014/58042435-b64d8800-7b08-11e9-8a4b-3172d76735b7.png)
+
+3. Click Next to unpack the installation files.
+4. Make sure &quot;Launch the setup program&quot; is checked and click &quot;Close&quot;.
+
+![](https://user-images.githubusercontent.com/18051014/58042440-b9487880-7b08-11e9-954c-3d111b28984e.png)
+
+5. Click next on the welcome screen that appears.
+
+![](https://user-images.githubusercontent.com/18051014/58042446-bcdbff80-7b08-11e9-8bd8-a4e74cc14fe3.png)
+
+6. Accept the license agreement and click &quot;Next.&quot;
+
+![](https://user-images.githubusercontent.com/18051014/58042448-bfd6f000-7b08-11e9-9cfd-e7cc7397ee08.png)
+
+7. You will be presented with the options of doing either a Complete or Custom install.  Select Complete.
+
+![](https://user-images.githubusercontent.com/18051014/58042454-c2394a00-7b08-11e9-93c8-bdf63391e581.png)
+
+8. For the &quot;Destination Folder&quot; and &quot;Python Destination Folder&quot; steps, accept the defaults and click &quot;Next.&quot;  Click &quot;Next&quot; again to proceed with the install.  The installation may take some time, depending on your computer.
+9. If a message box appears that says you need to update your cache, click ok.
+10. When installation is complete, click finish.
+11. If you are upgrading from ArcGIS 10.1 or later, no further action is required. Otherwise, if this is a fresh installation of ArcGIS, proceed to Step 11.
+12. Up until this point the installation is very much like any other installation.  However, activating the license is the most important part!  You will be presented with a window to authorize your copy of the software (ArcGIS Administrator Wizard). Non-Volpe users should contact their system administrator for detailed instructions on activating the ArcGIS license. Volpe users should select, on the left side:  &quot;Advanced (ArcInfo) Concurrent Use&quot;. Make sure you choose Concurrent, NOT Single Use. Under Step 2 (Define a License Manger for Concurrent Use products) select &quot;Define a License Manager now&quot; and enter the license server provided by Gary Baker.
+14. **Note** : if you closed the ArcGIS Administrator Wizard before setting up the license server or you need to change the license server you can configure this through the ArcGIS Administrator.  Navigate to the Start menu, right click on &quot;ArcGISArcGIS Administrator&quot;, select &quot;**run elevated**&quot; or &quot;**run as administrator**&quot;  to launch the ArcGIS Administrator.  Then click the Desktop tab and set the license manager as defined by your system administrator.
+15. You should now be able to run ArcGIS. However, the user can also optionally install ArcGIS 64-bit background geoprocessing to allow FTOT to be run in 64-bit, which may improve performance. This should be available from the same source where you retrieved the base installation of ArcGIS. Right click on the exe installation file and follow the prompts (similar to what you saw for the base installation) to install.
+
+![](https://user-images.githubusercontent.com/18051014/58042465-c5ccd100-7b08-11e9-8342-d1f14007eb08.png)
+
+
+
+## Additional Required Python Modules
+
+1. Six additional Python modules which do not come with the base installation of Python accompanying ArcGIS 10.6.1 are required for running FTOT. These include Pint, PULP, LXML, NetworkX and ImageIO. All of them are easily installable via Windows command line, but one (GDAL) must first be downloaded from the following link:  [https://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal](https://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal) Download GDAL‑2.2.4‑cp27‑cp27m‑win32.whl for the 32-bit version or GDAL‑2.2.4‑cp27‑cp27m‑win\_amd64.whl for the 64-bit version.
+2. Open a command line window by clicking on the Windows Start Menu, searching for &quot;Command Prompt&quot; and clicking on it.
+3. For running FTOT in 32-bit, paste the following lines in the command line window, one line at a time—press enter after pasting each line to install the module. Note that for GDAL (the last line), you will need to specify the exact path where you saved the whl file downloaded above.
+
+C:\Python27\ArcGIS10.6\python.exe -m pip install pint
+
+C:\Python27\ArcGIS10.6\python.exe -m pip install pulp
+
+C:\Python27\ArcGIS10.6\python.exe -m pip install lxml==3.6
+
+C:\Python27\ArcGIS10.6\python.exe -m pip install networkx
+
+C:\Python27\ArcGIS10.6\python.exe -m pip install imageio
+
+C:\Python27\ArcGIS10.6\python.exe -m pip install C:\Users\YOUR\_USER\_NAME\_HERE\Downloads\GDAL-2.2.4-cp27-cp27m-win32.whl
+
+4. For running FTOT in 64-bit, paste the following text in the command line window, one line at a time—press enter after pasting each line to install the module. Note that for GDAL (the last line), you will need to specify the exact path where you saved the whl file downloaded above.
+
+C:\Python27\ArcGISx6410.6\python.exe -m pip install pint
+
+C:\Python27\ArcGISx6410.6\python.exe -m pip install pulp
+
+C:\Python27\ArcGISx6410.6\python.exe -m pip install lxml==3.6
+
+C:\Python27\ArcGISx6410.6\python.exe -m pip install networkx
+
+C:\Python27\ArcGISx6410.6\python.exe -m pip install imageio
+
+C:\Python27\ArcGISx6410.6\python.exe -m pip install C:\Users\YOUR\_USER\_NAME\_HERE\Downloads\GDAL-2.2.4-cp27-cp27m-win\_amd64.whl
+
+## FTOT
+
+1. To install FTOT, navigate to the FTOT repository on GitHub: [https://github.com/VolpeUSDOT/FTOT](https://github.com/VolpeUSDOT/FTOT) NOTE—THE CURRENT LINK IS THE INTERNAL VERSION WHICH IS NOT AVAILABLE OUTSIDE VOLPE
+2. If you already have experience with Git or GitHub, clone the repository using your preferred method (GitHub Desktop, command line, etc.). If you have no previous experience with GitHub, click the &#39;Clone or download&#39; dropdown and select &#39;Download Zip&quot;
+3. Unzip the contents into the following directory: C:/FTOT
+4. Once cloned/unzipped, the directory containing FTOT should look like the following:
+![](https://user-images.githubusercontent.com/18051014/57955942-4602f480-78c5-11e9-8ce4-8a41f73de4db.png)
+5. There is additional scenario and transportation network data that is required in order to run FTOT. Navigate to the following box.com link: [https://volpe.app.box.com/folder/66185234889](https://volpe.app.box.com/folder/66185234889)
+6. Download the contents of this folder and save them to within the C:/FTOT directory on your machine. After you download and save this data, your C:/FTOT directory should contain a scenarios folder and documentation folder. Inside the scenarios folder should be a common_data folder along with a directory containing quick start scenarios.
+
+## Tableau Reader 
+
+To view the Tableau dashboard, install the free software, Tableau Reader, downloaded from here: https://www.tableau.com/products/reader.  To install the software, follow the prompted instructions.  (NOTE:  If you already have Tableau Desktop v2019.1 or higher installed then you can skip this step).
