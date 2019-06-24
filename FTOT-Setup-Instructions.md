@@ -88,7 +88,11 @@ C:\Python27\ArcGISx6410.6\python.exe -m pip install C:\Users\YOUR\_USER\_NAME\_H
 4. Once cloned/unzipped, the directory containing FTOT should look like the following:
 ![](https://user-images.githubusercontent.com/18051014/60039444-b818e700-9684-11e9-987d-18282f12bbef.png)
 5. There is additional scenario and transportation network data that is required in order to run FTOT. Navigate to the following box.com link: [https://volpe.app.box.com/folder/66185234889](https://volpe.app.box.com/folder/66185234889)
-6. Download the contents of this folder and save them to within the C:/FTOT directory on your machine. After you download and save this data, your C:/FTOT directory should contain a scenarios folder and documentation folder. Inside the scenarios folder should be a common_data folder along with a directory containing quick start scenarios.
+6. Separately download the two subfolders contained at this link (Scenarios and Documentation) by clicking on the ... button next to each subfolder and clicking on Download. Extract the contents to within the C:/FTOT directory on your machine. After you download and save this data, your C:/FTOT directory should contain a scenarios folder and documentation folder in addition to the existing folder and files. 
+
+![](https://user-images.githubusercontent.com/18051014/60043529-49d92200-968e-11e9-87fd-0ecf95341035.png)
+
+Inside the scenarios folder should be a common_data folder along with a directory containing quick start scenarios.
 
 ## Tableau Reader 
 
