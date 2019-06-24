@@ -83,8 +83,8 @@ C:\Python27\ArcGISx6410.6\python.exe -m pip install C:\Users\YOUR\_USER\_NAME\_H
 ## FTOT
 
 1. To install FTOT, navigate to the FTOT repository on GitHub: [https://github.com/VolpeUSDOT/FTOT-Public](https://github.com/VolpeUSDOT/FTOT-Public)
-2. If you already have experience with Git or GitHub, clone the repository using your preferred method (GitHub Desktop, command line, etc.). If you have no previous experience with GitHub, click the &#39;Clone or download&#39; dropdown and select &#39;Download Zip&quot;
-3. Unzip the contents into the following directory: C:/FTOT Ensure that the first layer inside C:/FTOT is a subfolder called "program" and two additional files named '.gitignore' and '.gitattribute' Depending on the program you used to unzip the zip file, the contents may need to be moved,
+2. Click the &#39;Clone or download&#39; dropdown and select &#39;Download Zip&quot;
+3. Unzip the contents into the following directory: C:/FTOT Ensure that the first layer inside C:/FTOT is a subfolder called "program" and two additional files named '.gitignore' and '.gitattribute' The contents may need to be moved.
 4. Once cloned/unzipped, the directory containing FTOT should look like the following:
 ![](https://user-images.githubusercontent.com/18051014/60039444-b818e700-9684-11e9-987d-18282f12bbef.png)
 5. There are additional scenario and transportation network data that is required in order to run FTOT. Navigate to the following box.com link: [https://volpe.app.box.com/folder/66185234889](https://volpe.app.box.com/folder/66185234889)
