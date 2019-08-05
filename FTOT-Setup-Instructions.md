@@ -99,4 +99,4 @@ Inside the scenarios folder should be a common_data folder along with a director
 
 ## Tableau Reader 
 
-To view the Tableau dashboard, install the free software, Tableau Reader, downloaded from here: https://www.tableau.com/products/reader.  To install the software, follow the prompted instructions.  (NOTE:  If you already have Tableau Desktop v2019.1 or higher installed then you can skip this step).
+To view the Tableau dashboard, install the free software, Tableau Reader, downloaded from here: https://www.tableau.com/products/reader.  To install the software, follow the prompted instructions.  (NOTE:  If you already have Tableau Desktop v2019.2 or higher installed then you can skip this step).
