@@ -1,1 +1,1 @@
-# [FTOT Installation Instructions](https://github.com/VolpeUSDOT/FTOT-Public/wiki/FTOT-Setup-Instructions)
+# [FTOT Installation Instructions](https://github.com/VolpeUSDOT/FTOT-Public/wiki/FTOT-Installation-Guide)
