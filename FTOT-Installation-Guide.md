@@ -11,7 +11,7 @@ The following guide walks the user through the steps needed to setup and install
 
 ESRI ArcGIS Version 10.6.1 (Geographic Information System (GIS) Program) performs the geospatial analysis elements of the tool.  The Advanced License level of ArcGIS is required. FTOT may run on earlier versions of ArcGIS dating back to v 10.1, but for full support and functionality v 10.6.1 is highly recommended.
 
-Because ArcGIS is commercial, licensed software, the following installation instructions assume that A) You already have access to the software and B) You have a license to use the software. Volpe employees can contact Gary Baker ([gary.baker@dot.gov](mailto:gary.baker@dot.gov)) for access to the installation files and license information for ArcGIS and ArcGIS Desktop Background Geoprocessing. For non-Volpe employees, contact your system administrator about how to access and license ArcGIS in your organization.
+Because ArcGIS is commercial, licensed software, the following installation instructions assume that A) You already have access to the software and B) You have a license to use the software.
 
 NOTE: Some of the pictures in this document are from installing version 10.4.1 but the process is essentially the same for 10.6.1.
 
