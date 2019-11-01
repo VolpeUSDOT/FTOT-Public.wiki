@@ -6,7 +6,7 @@ The zip files below contain the `Documentation` and `Scenario` directories.
 ### Troubleshooting tip: Rename the file with a .zip extension if necessary. 
 
 # Next Steps
-Return to the [FTOT Installation Guide wiki.](https://github.com/VolpeUSDOT/FTOT-Public/wiki/FTOT-Installation-Guide) to complete the installation.
+Return to the [FTOT Installation Guide wiki.](https://github.com/VolpeUSDOT/FTOT-Public/wiki/FTOT-Installation-Guide#ftot) to complete the installation.
 
 
 
