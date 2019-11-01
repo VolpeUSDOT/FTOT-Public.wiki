@@ -1,0 +1,12 @@
+# Documentation and Scenario Dataset Versions
+The zip files below contain the `Documentation` and Scenario directories. 
+- FTOT_2019_4.zip (upcoming)
+- [FTOT_2019_3.zip](http://www.volpe.dot.gov/our-work/FTOT)
+
+### Troubleshooting tip: Rename the file with a .zip file extension if necessary. 
+
+# Next Steps
+Return to the [FTOT Installation Guide wiki.](https://github.com/VolpeUSDOT/FTOT-Public/wiki/FTOT-Installation-Guide) to complete the installation.
+
+
+
