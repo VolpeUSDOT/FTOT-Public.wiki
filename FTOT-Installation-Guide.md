@@ -42,7 +42,7 @@ NOTE: Some of the pictures in this document are from installing version 10.4.1 b
 9. If a message box appears that says you need to update your cache, click ok.
 10. When installation is complete, click finish.
 11. If you are upgrading from ArcGIS 10.1 or later, no further action is required. Otherwise, if this is a fresh installation of ArcGIS, proceed to Step 11.
-12. Up until this point the installation is very much like any other installation.  However, activating the license is the most important part!  You will be presented with a window to authorize your copy of the software (ArcGIS Administrator Wizard). Non-Volpe users should contact their system administrator for detailed instructions on activating the ArcGIS license. Volpe users should select, on the left side:  &quot;Advanced (ArcInfo) Concurrent Use&quot;. Make sure you choose Concurrent, NOT Single Use. Under Step 2 (Define a License Manger for Concurrent Use products) select &quot;Define a License Manager now&quot; and enter the license server provided by Gary Baker.
+12. Up until this point the installation is very much like any other installation.  However, activating the license is the most important part!  You will be presented with a window to authorize your copy of the software (ArcGIS Administrator Wizard). Non-Volpe users should contact their system administrator for detailed instructions on activating the ArcGIS license. Note that FTOT is compatible with any ArcGIS license level (Basic, Standard, Advanced) However, it is generally advised that users select the highest level license available. Volpe users should select, on the left side:  &quot;Advanced (ArcInfo) Concurrent Use&quot;. Make sure you choose Concurrent, NOT Single Use. Under Step 2 (Define a License Manger for Concurrent Use products) select &quot;Define a License Manager now&quot; and enter the license server provided by Gary Baker.
 14. **Note** : if you closed the ArcGIS Administrator Wizard before setting up the license server or you need to change the license server you can configure this through the ArcGIS Administrator.  Navigate to the Start menu, right click on &quot;ArcGISArcGIS Administrator&quot;, select &quot;**run elevated**&quot; or &quot;**run as administrator**&quot;  to launch the ArcGIS Administrator.  Then click the Desktop tab and set the license manager as defined by your system administrator. For FTOT to fully function, the Advanced (ArcInfo) license is required.
 15. You should now be able to run ArcGIS. However, the user can also optionally install ArcGIS 64-bit background geoprocessing to allow FTOT to be run in 64-bit, which may improve performance. This should be available from the same source where you retrieved the base installation of ArcGIS. Right click on the exe installation file and follow the prompts (similar to what you saw for the base installation) to install.
 
@@ -58,13 +58,13 @@ NOTE: Some of the pictures in this document are from installing version 10.4.1 b
 
 C:\Python27\ArcGIS10.6\python.exe -m pip install pint
 
-C:\Python27\ArcGIS10.6\python.exe -m pip install pulp
+C:\Python27\ArcGIS10.6\python.exe -m pip install pulp==1.6.10
 
 C:\Python27\ArcGIS10.6\python.exe -m pip install lxml==3.6
 
 C:\Python27\ArcGIS10.6\python.exe -m pip install networkx
 
-C:\Python27\ArcGIS10.6\python.exe -m pip install imageio
+C:\Python27\ArcGIS10.6\python.exe -m pip install imageio==2.6
 
 C:\Python27\ArcGIS10.6\python.exe -m pip install C:\Users\YOUR\_USER\_NAME\_HERE\Downloads\GDAL-2.2.4-cp27-cp27m-win32.whl
 
@@ -72,13 +72,13 @@ C:\Python27\ArcGIS10.6\python.exe -m pip install C:\Users\YOUR\_USER\_NAME\_HERE
 
 C:\Python27\ArcGISx6410.6\python.exe -m pip install pint
 
-C:\Python27\ArcGISx6410.6\python.exe -m pip install pulp
+C:\Python27\ArcGISx6410.6\python.exe -m pip install pulp==1.6.10
 
 C:\Python27\ArcGISx6410.6\python.exe -m pip install lxml==3.6
 
 C:\Python27\ArcGISx6410.6\python.exe -m pip install networkx
 
-C:\Python27\ArcGISx6410.6\python.exe -m pip install imageio
+C:\Python27\ArcGISx6410.6\python.exe -m pip install imageio==2.6
 
 C:\Python27\ArcGISx6410.6\python.exe -m pip install C:\Users\YOUR\_USER\_NAME\_HERE\Downloads\GDAL-2.2.4-cp27-cp27m-win\_amd64.whl
 
@@ -86,7 +86,7 @@ C:\Python27\ArcGISx6410.6\python.exe -m pip install C:\Users\YOUR\_USER\_NAME\_H
 
 1. To install FTOT, navigate to the FTOT repository on GitHub: [https://github.com/VolpeUSDOT/FTOT-Public](https://github.com/VolpeUSDOT/FTOT-Public)
 2. Click the &#39;Clone or download&#39; dropdown and select &#39;Download Zip&quot;
-3. Unzip the contents into the following directory: C:/FTOT.
+3. Unzip the contents into the following directory: C:/FTOT (the FTOT directory may need to be renamed from FTOT-Public-Master).
 Ensure that the first layer inside C:/FTOT is a subfolder called "program" and two additional files named '.gitignore' and '.gitattribute'. The contents may need to be moved into this configuration if they did not unzip this way automatically.
 4. Once cloned/unzipped, the directory containing FTOT should look like the following:
 ![](https://user-images.githubusercontent.com/18051014/60039444-b818e700-9684-11e9-987d-18282f12bbef.png)
