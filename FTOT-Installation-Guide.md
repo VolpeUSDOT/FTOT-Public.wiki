@@ -2,7 +2,7 @@
 
 The following guide walks the user through the steps needed to setup and install FTOT and its dependencies including the following:
 
-* ArcGIS 10.6.1 (includes a base installation of Python 2.7) and ArcGIS 10.6.1 Desktop Background Geoprocessing (separate installation)
+* ArcGIS 10.6.1 (includes a base installation of Python 2.7) and ArcGIS 10.6.1 Desktop Background Geoprocessing (separate installation). Note that all versions of ArcGIS between 10.1 and 10.7.1 are compatible with FTOT, but the current version of FTOT is not currently compatible with any version of ArcGIS Pro
 * Additional required Python modules
 * FTOT GitHub repository and quick start scenario/common data
 * Tableau Reader for viewing Tableau dashboard graphical outputs.  
