@@ -2,14 +2,15 @@
 
 The following guide walks the user through the steps needed to setup and install FTOT and its dependencies including the following:
 
-* ArcGIS 10.6.1 (includes a base installation of Python 2.7) and ArcGIS 10.6.1 Desktop Background Geoprocessing (separate installation). Note that all versions of ArcGIS between 10.1 and 10.7.1 are compatible with FTOT, but the current version of FTOT is not currently compatible with any version of ArcGIS Pro
+* ESRI ArcGIS (versions 10.6.1-10.8.1 supported). Note: _FTOT is not currently compatible with any version of ArcGIS Pro_
+* ESRI ArcGIS Desktop Background Geoprocessing (separate installation). 
 * Additional required Python modules
 * FTOT GitHub repository and quick start scenario/common data
 * Tableau Reader for viewing Tableau dashboard graphical outputs.  
 
-## ArcGIS 10.6.1
+## ESRI ArcGIS (versions 10.6.1 - 10.8.1 supported)
 
-ESRI ArcGIS Version 10.6.1 (Geographic Information System (GIS) Program) performs the geospatial analysis elements of the tool.  The Advanced License level of ArcGIS is required. FTOT may run on earlier versions of ArcGIS dating back to v 10.1, but for full support and functionality v 10.6.1 is highly recommended.
+ESRI ArcGIS Version 10.6.1 or higher (Geographic Information System (GIS) Program) performs the geospatial analysis elements of the tool.  The Advanced License level of ArcGIS is required. FTOT may run on earlier versions of ArcGIS dating back to v 10.1, but for full support and functionality v 10.6.1 or higher is recommended.
 
 Because ArcGIS is commercial, licensed software, the following installation instructions assume that A) You already have access to the software and B) You have a license to use the software.
 
@@ -50,11 +51,51 @@ NOTE: Some of the pictures in this document are from installing version 10.4.1 b
 
 
 
-## Additional Required Python Modules
+## FTOT
 
-1. Six additional Python modules which do not come with the base installation of Python accompanying ArcGIS 10.6.1 are required for running FTOT. These include Pint, PULP, LXML, NetworkX and ImageIO. All of them are easily installable via Windows command line, but one (GDAL) must first be downloaded from the following link:  [https://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal](https://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal) Download GDAL‑2.2.4‑cp27‑cp27m‑win32.whl for the 32-bit version or GDAL‑2.2.4‑cp27‑cp27m‑win\_amd64.whl for the 64-bit version.
+#### Download FTOT repository
+
+1. To install FTOT, navigate to the FTOT repository on GitHub: [https://github.com/VolpeUSDOT/FTOT-Public](https://github.com/VolpeUSDOT/FTOT-Public)
+
+2. Click the Code dropdown, and select &#39;Download Zip&quot;
+![clone_snip](https://user-images.githubusercontent.com/45362680/92968787-5be4e300-f441-11ea-9c6e-2e3e37e0dbcb.png)
+
+3. Unzip the contents into the following directory: C:\FTOT 
+* Note: _on some systems the FTOT directory may need to be renamed from FTOT-Public-Master_.
+* Ensure that the first layer inside C:\FTOT is a subfolder called "program", a file named 'simple_setup.bat', and two additional files named '.gitignore' and '.gitattribute' among other individual files. The contents may need to be moved into this configuration if they did not unzip this way automatically.
+
+![ftot_dir](https://user-images.githubusercontent.com/45362680/92970347-21c91080-f444-11ea-8032-cc0d75b74265.png)
+
+#### Install FTOT's Python dependencies
+
+4. Open a command line window by clicking on the Windows Start Menu, searching for &quot;Command Prompt&quot; and clicking on it.
+5. Click and drag the file 'simple_setup.bat' from the C:\FTOT folder to the command line window, and press enter.
+6. When prompted in the command line window, copy and paste the full path to your Python installation into the command line, and press enter. The path you enter should have a form like C:\Python27\ArcGIS10.6\python.exe for the 32-bit version or C:\Python27\ArcGISx6410.6\python.exe for the 64-bit version. 
+* Note: your version of ArcGIS may vary,for version 10.8.1, for example the path would include e.g. ArcGISx6410.8 
+* Note:_ warnings about Python 2.7 being deprecated do not impact the installation of the dependencies. _ See Alternate Installation Instructions bellow if the simple_setup.bat scripts fails. 
+![simple_setup.bat_snip](https://user-images.githubusercontent.com/45362680/92970083-b54e1180-f443-11ea-9976-d27babc8b196.png) 
+
+#### Download FTOT datasets
+
+5. There are additional scenario and transportation network data that is required in order to run FTOT. This dataset can be downloaded directly from [here](https://github.com/VolpeUSDOT/FTOT-Public/wiki/Documentation-and-Scenario-Datasets). Only the most recent version of the zip needs to be downloaded.
+6. Extract the contents to within the C:\FTOT directory on your machine. After you download and save this data, your C:\FTOT directory should contain a scenarios folder and documentation folder in addition to the existing folder and files. 
+
+![](https://user-images.githubusercontent.com/18051014/60043529-49d92200-968e-11e9-87fd-0ecf95341035.png)
+
+Inside the scenarios folder should be a common_data folder along with a directory containing quick start scenarios.
+
+## Tableau Reader 
+
+To view the Tableau dashboard, install the free software, Tableau Reader, downloaded from here: https://www.tableau.com/products/reader.  To install the software, follow the prompted instructions.  (NOTE:  If you already have Tableau Desktop v2019.2 or higher installed then you can skip this step).
+
+
+## Alternate Installation Method
+
+If the simple_setup.bat script does not successfully run on your machine, follow these steps to manually install FTOT's dependencies:
+
+1. Six additional Python modules which do not come with the base installation of Python accompanying ArcGIS 10.6.1 are required for running FTOT. These include Pint, PULP, LXML, NetworkX, ImageIO, and GDAL. 
 2. Open a command line window by clicking on the Windows Start Menu, searching for &quot;Command Prompt&quot; and clicking on it.
-3. For running FTOT in 32-bit, paste the following lines in the command line window, one line at a time—press enter after pasting each line to install the module. Note that for GDAL (the last line), you will need to specify the exact path where you saved the whl file downloaded above.
+3. For running FTOT in 32-bit, paste the following lines in the command line window and hit enter. This will install the six modules using the Python module Pip Installs Package (pip). 
 
 C:\Python27\ArcGIS10.6\python.exe -m pip install pint
 
@@ -66,7 +107,7 @@ C:\Python27\ArcGIS10.6\python.exe -m pip install networkx
 
 C:\Python27\ArcGIS10.6\python.exe -m pip install imageio==2.6
 
-C:\Python27\ArcGIS10.6\python.exe -m pip install C:\Users\YOUR\_USER\_NAME\_HERE\Downloads\GDAL-2.2.4-cp27-cp27m-win32.whl
+C:\Python27\ArcGIS10.6\python.exe -m pip install C:\FTOT\dependencies\GDAL-2.2.4-cp27-cp27m-win32.whl
 
 4. For running FTOT in 64-bit, paste the following text in the command line window, one line at a time—press enter after pasting each line to install the module. Note that for GDAL (the last line), you will need to specify the exact path where you saved the whl file downloaded above.
 
@@ -80,23 +121,4 @@ C:\Python27\ArcGISx6410.6\python.exe -m pip install networkx
 
 C:\Python27\ArcGISx6410.6\python.exe -m pip install imageio==2.6
 
-C:\Python27\ArcGISx6410.6\python.exe -m pip install C:\Users\YOUR\_USER\_NAME\_HERE\Downloads\GDAL-2.2.4-cp27-cp27m-win\_amd64.whl
-
-## FTOT
-
-1. To install FTOT, navigate to the FTOT repository on GitHub: [https://github.com/VolpeUSDOT/FTOT-Public](https://github.com/VolpeUSDOT/FTOT-Public)
-2. Click the &#39;Clone or download&#39; dropdown and select &#39;Download Zip&quot;
-3. Unzip the contents into the following directory: C:/FTOT (the FTOT directory may need to be renamed from FTOT-Public-Master).
-Ensure that the first layer inside C:/FTOT is a subfolder called "program" and two additional files named '.gitignore' and '.gitattribute'. The contents may need to be moved into this configuration if they did not unzip this way automatically.
-4. Once cloned/unzipped, the directory containing FTOT should look like the following:
-![](https://user-images.githubusercontent.com/18051014/60039444-b818e700-9684-11e9-987d-18282f12bbef.png)
-5. There are additional scenario and transportation network data that is required in order to run FTOT. This dataset can be downloaded directly from [here](https://github.com/VolpeUSDOT/FTOT-Public/wiki/Documentation-and-Scenario-Datasets). Only the most recent version of the zip needs to be downloaded.
-6. Extract the contents to within the C:/FTOT directory on your machine. After you download and save this data, your C:/FTOT directory should contain a scenarios folder and documentation folder in addition to the existing folder and files. 
-
-![](https://user-images.githubusercontent.com/18051014/60043529-49d92200-968e-11e9-87fd-0ecf95341035.png)
-
-Inside the scenarios folder should be a common_data folder along with a directory containing quick start scenarios.
-
-## Tableau Reader 
-
-To view the Tableau dashboard, install the free software, Tableau Reader, downloaded from here: https://www.tableau.com/products/reader.  To install the software, follow the prompted instructions.  (NOTE:  If you already have Tableau Desktop v2019.2 or higher installed then you can skip this step).
+C:\Python27\ArcGISx6410.6\python.exe -m pip install C:\FTOT\dependencies\GDAL-2.2.4-cp27-cp27m-win_amd64.whl
