@@ -80,8 +80,8 @@ The user can also optionally install ArcGIS 64-bit background geoprocessing (inc
 
 #### Download FTOT datasets
 
-5. There are additional scenario and transportation network data that is required in order to run FTOT. This dataset can be downloaded directly from [here](https://github.com/VolpeUSDOT/FTOT-Public/wiki/Documentation-and-Scenario-Datasets). Only the most recent version of the zip needs to be downloaded.
-6. Extract the contents to within the C:\FTOT directory on your machine. After you download and save this data, your C:\FTOT directory should contain a scenarios folder and documentation folder in addition to the existing folder and files. 
+7. There are additional scenario and transportation network data that is required in order to run FTOT. This dataset can be downloaded directly from [here](https://github.com/VolpeUSDOT/FTOT-Public/wiki/Documentation-and-Scenario-Datasets). Only the most recent version of the zip needs to be downloaded.
+8. Extract the contents to within the C:\FTOT directory on your machine. After you download and save this data, your C:\FTOT directory should contain a scenarios folder and documentation folder in addition to the existing folder and files. 
 
 ![](https://user-images.githubusercontent.com/18051014/60043529-49d92200-968e-11e9-87fd-0ecf95341035.png)
 
