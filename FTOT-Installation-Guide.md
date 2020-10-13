@@ -10,7 +10,9 @@ The following guide walks the user through the steps needed to setup and install
 
 ## ESRI ArcGIS (versions 10.6.1 - 10.8.1 supported)
 
-ESRI ArcGIS Version 10.6.1 or higher (Geographic Information System (GIS) Program) performs the geospatial analysis elements of the tool.  The Advanced License level of ArcGIS is required. FTOT may run on earlier versions of ArcGIS dating back to v 10.1, but for full support and functionality v 10.6.1 or higher is recommended.
+ESRI ArcGIS Version 10.6.1 or higher (Geographic Information System (GIS) Program) performs the geospatial analysis elements of the tool. FTOT may run on earlier versions of ArcGIS dating back to v 10.1, but for full support and functionality v 10.6.1 or higher is recommended.
+
+While FTOT will function with any license-level of ArcGIS (Basic, Standard, or Advanced) **the Advanced license level of ArcGIS is highly recommended. **Unexpected behavior and/or performance issues may emerge with a Basic or Standard license, and support is more limited.
 
 Because ArcGIS is commercial, licensed software, the following installation instructions assume that A) You already have access to the software and B) You have a license to use the software.
 
@@ -43,13 +45,14 @@ NOTE: Some of the pictures in this document are from installing version 10.4.1 b
 9. If a message box appears that says you need to update your cache, click ok.
 10. When installation is complete, click finish.
 11. If you are upgrading from ArcGIS 10.1 or later, no further action is required. Otherwise, if this is a fresh installation of ArcGIS, proceed to Step 11.
-12. Up until this point the installation is very much like any other installation.  However, activating the license is the most important part!  You will be presented with a window to authorize your copy of the software (ArcGIS Administrator Wizard). Non-Volpe users should contact their system administrator for detailed instructions on activating the ArcGIS license. Note that FTOT is compatible with any ArcGIS license level (Basic, Standard, Advanced) However, it is generally advised that users select the highest level license available. Volpe users should select, on the left side:  &quot;Advanced (ArcInfo) Concurrent Use&quot;. Make sure you choose Concurrent, NOT Single Use. Under Step 2 (Define a License Manger for Concurrent Use products) select &quot;Define a License Manager now&quot; and enter the license server provided by Gary Baker.
-14. **Note** : if you closed the ArcGIS Administrator Wizard before setting up the license server or you need to change the license server you can configure this through the ArcGIS Administrator.  Navigate to the Start menu, right click on &quot;ArcGISArcGIS Administrator&quot;, select &quot;**run elevated**&quot; or &quot;**run as administrator**&quot;  to launch the ArcGIS Administrator.  Then click the Desktop tab and set the license manager as defined by your system administrator. For FTOT to fully function, the Advanced (ArcInfo) license is required.
-15. You should now be able to run ArcGIS. However, the user can also optionally install ArcGIS 64-bit background geoprocessing to allow FTOT to be run in 64-bit, which may improve performance. This should be available from the same source where you retrieved the base installation of ArcGIS. Right click on the exe installation file and follow the prompts (similar to what you saw for the base installation) to install.
+12. Up until this point the installation is very much like any other installation.  However, activating the license is the most important part!  You will be presented with a window to authorize your copy of the software (ArcGIS Administrator Wizard). Non-Volpe users should contact their system administrator for detailed instructions on activating the ArcGIS license. Note that FTOT is compatible with any ArcGIS license level (Basic, Standard, Advanced) However, it is generally advised that users select the highest level license available and full support for FTOT is only available with the Advanced license. Volpe users should select, on the left side:  &quot;Advanced (ArcInfo) Concurrent Use&quot;. Make sure you choose Concurrent, NOT Single Use. Under Step 2 (Define a License Manger for Concurrent Use products) select &quot;Define a License Manager now&quot; and enter the license server provided by Gary Baker.
+14. **Note** : if you closed the ArcGIS Administrator Wizard before setting up the license server or you need to change the license server you can configure this through the ArcGIS Administrator.  Navigate to the Start menu, right click on &quot;ArcGISArcGIS Administrator&quot;, select &quot;**run elevated**&quot; or &quot;**run as administrator**&quot;  to launch the ArcGIS Administrator.  Then click the Desktop tab and set the license manager as defined by your system administrator. For full support and functionality in FTOT, the Advanced (ArcInfo) license is highly recommended.
+15. You should now be able to run ArcGIS. However, see below for installing the 64-bit background geoprocessing module of ArcGIS, which will allow you to run FTOT in 64-bit.
 
 ![](https://user-images.githubusercontent.com/18051014/58042465-c5ccd100-7b08-11e9-8342-d1f14007eb08.png)
 
-
+## ESRI ArcGIS Desktop Background Geoprocessing
+The user can also optionally install ArcGIS 64-bit background geoprocessing (including a 64-bit installation of Python) to allow FTOT to be run in 64-bit. Installing this will improve performance on FTOT scenarios and allow you to run larger scenarios that fail when run using the 32-bit installation of Python. This should be available from the same source where you retrieved the base installation of ArcGIS. Right click on the exe installation file and follow the prompts (similar to what you saw for the base installation) to install.
 
 ## FTOT
 
