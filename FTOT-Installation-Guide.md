@@ -87,6 +87,8 @@ The user can also optionally install ArcGIS 64-bit background geoprocessing (inc
 
 Inside the scenarios folder should be a common_data folder along with a directory containing quick start scenarios.
 
+At this point, you can verify that FTOT is fully functional by running one of the pre-built quick start scenarios (for detailed instructions, consult the quick start documentation within the C:/FTOT/Documentation folder). However, Tableau reporting outputs will not be fully functional until you have installed Tableau or Tableau Reader (see below for installation instructions).
+
 ## Tableau Reader 
 
 To view the Tableau dashboard, install the free software, Tableau Reader, downloaded from here: https://www.tableau.com/products/reader.  To install the software, follow the prompted instructions.  (NOTE:  If you already have Tableau Desktop v2019.2 or higher installed then you can skip this step).
