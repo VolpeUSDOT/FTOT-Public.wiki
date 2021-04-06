@@ -1,6 +1,6 @@
 # [FTOT Installation Instructions](https://github.com/VolpeUSDOT/FTOT-Public/wiki/FTOT-Installation-Guide)
 
-# [FTOT Installation Instructions (FTOT 2020.4.1 and earlier versions with a dependency on ArcGIS 10.x)](https://github.com/VolpeUSDOT/FTOT-Public/wiki/FTOT-Installation-Guide-ArcGIS-Legacy)
+# [Old FTOT Installation Instructions (FTOT 2020.4.1 and earlier versions with a dependency on ArcGIS 10.x)](https://github.com/VolpeUSDOT/FTOT-Public/wiki/FTOT-Installation-Guide-(ArcGIS-Legacy))
 
 # [Documentation and Scenario Datasets](https://github.com/VolpeUSDOT/FTOT-Public/wiki/Documentation-and-Scenario-Datasets)
 
