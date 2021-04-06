@@ -60,8 +60,7 @@ The user can also optionally install ArcGIS 64-bit background geoprocessing (inc
 
 1. To install FTOT, navigate to the FTOT repository on GitHub: [https://github.com/VolpeUSDOT/FTOT-Public](https://github.com/VolpeUSDOT/FTOT-Public)
 
-2. Navigate to the Releases section [https://github.com/VolpeUSDOT/FTOT-Public/releases](https://github.com/VolpeUSDOT/FTOT-Public/releases), click on the FTOT version you would like to download (2020.4.1 is the latest version compatible with ArcGIS/Python 2-- subsequent versions require ArcGIS Pro) and select &#39;Source Code&quot;
-![clone_snip](https://user-images.githubusercontent.com/45362680/92968787-5be4e300-f441-11ea-9c6e-2e3e37e0dbcb.png)
+2. Navigate to the Releases section [https://github.com/VolpeUSDOT/FTOT-Public/releases](https://github.com/VolpeUSDOT/FTOT-Public/releases), click on the FTOT version you would like to download (2020.4.1 is the latest version compatible with ArcGIS/Python 2-- subsequent versions require ArcGIS Pro) and select Source Code to download a zipped copy of the release.
 
 3. Unzip the contents into the following directory: C:\FTOT 
 * Note: _on some systems the FTOT directory may need to be renamed from FTOT-Public-Master_.
