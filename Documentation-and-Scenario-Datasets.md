@@ -1,8 +1,8 @@
 # Documentation and Scenario Dataset Versions
 The zip files below contain the `Documentation` and `Scenario` directories.
-- [FTOT_2021_1.zip Check back soon for link]()
-- [FTOT_2020_4.1.zip Check back soon for link]()
-- [FTOT_2020_4.zip](http://www.volpe.dot.gov/our-work/FTOT)
+- [FTOT_2021_1.zip](https://public.huddle.com/b/ZGDjEM/index.html)
+- [FTOT_2020_4.1.zip(https://public.huddle.com/b/zYVXkw/index.html)
+- ~FTOT_2020_4.zip~ _Deprecated_
 - ~FTOT_2020_3.zip~ _Deprecated_
 - ~FTOT_2020_2.zip~ _Deprecated_
 - ~FTOT_2020_1.zip~ _Deprecated_
