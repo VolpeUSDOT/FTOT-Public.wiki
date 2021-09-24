@@ -2,18 +2,20 @@ This section provides tips and resources for locating or preparing your own GIS-
 
 As mentioned in the core FTOT Documentation, FTOT includes default facility location data with point feature classes representing the geographic centroid of the most populated place in every US county. The below guidance is specific to leveraging other facility location data or creating your own.
 
+ArcGIS Pro is a required dependency for running FTOT. While you are not required to use ArcGIS Pro to undertake an FTOT analysis (FTOT automatically leverages its functionality in the background), it does provide additional GIS functionality which can help you prepare your FTOT inputs and analyze and visualize your FTOT outputs. The below tips and resources reference ArcGIS Pro functionality.
+
 # Existing Data
-* Any standard GIS-formatted point feature class (e.g. shapefile, file geodatabase, etc.) is acceptable. The key requirements are that 
-  * There be distinct feature classes for each FTOT facility type (e.g. raw material producers, processors, and ultimate destinations) and 
+* Any standard GIS-formatted point feature class (e.g. shapefile, file geodatabase, etc.) is acceptable. The key requirements are that:
+  * There should be distinct feature classes representing each FTOT facility type (e.g. raw material producers, processors, and ultimate destinations).
   * The feature classes must contain a “facility_name” attribute populated with unique facility names for each facility. These facility names must be the same facility names represented in your commodity csvs. 
 * In the likely event that the facility_name field name is not included with a pre-existing GIS feature class you are hoping to utilize, you can use ArcGIS Pro to [add a new field](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/add-field.htm) and then [calculate the contents of that new field based on another existing field](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-field.htm). Alternatively, you can rename an existing attribute to “facility_name” using the "[Alter Field](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/alter-field-properties.htm)" tool.
 
-# Common FTOT Facility GIS Data Sources
+# Potential FTOT Facility GIS Data Sources
 * U.S. Energy Information Administration: https://www.eia.gov/maps/layer_info-m.php Contains shapefiles with the locations of biodiesel plants, power plants, and other energy-related facilities
 * Bureau of Transportation Statistics: https://data-usdot.opendata.arcgis.com/ Facility location information includes airports, ports, air-to-truck intermodal freight facilities, and other facilities.
 
 # Creating your Own Data
-ArcGIS Pro is a required dependency for running FTOT. While you are not required to use ArcGIS Pro while undertaking an FTOT analysis, the software provides functionality which can help you prepare your FTOT inputs and analyze and visualize your FTOT outputs.
+
 
 * Open ArcGIS Pro and create a blank map template, saving the project in a directory of your choice.   
 ## Building Facility Data from the Template Facilities
