@@ -14,11 +14,10 @@ ArcGIS Pro is a required dependency for running FTOT. While you are not required
 * U.S. Energy Information Administration: https://www.eia.gov/maps/layer_info-m.php Contains shapefiles with the locations of biodiesel plants, power plants, and other energy-related facilities
 * Bureau of Transportation Statistics: https://data-usdot.opendata.arcgis.com/ Facility location information includes airports, ports, air-to-truck intermodal freight facilities, and other facilities.
 
-# Creating your Own Data
+# Creating Custom Facility Location Data based on Template
 The below section walks you through creating your own facility location data using the quick start county-based facility location data as a template.
 
 * Open ArcGIS Pro and create a blank map template, saving the project in a directory of your choice.   
-## Building Facility Data from the Template Facilities
 * FTOT comes with template facilities geodatabases prepopulated with the populated place centroids of every US county (the point representing each county is placed at the geographic center of the place with the highest population in each county). If you installed FTOT in the default location, it can be found in C:\FTOT\scenarios\quick_start\input_data\facilities.gdb
 * The three feature classes inside this geodatabase can be added to your blank map using the Add Data button.
 * The facilities can easily be viewed, queried and subset in ArcGIS Pro. The attribute table for each feature class contains the Federal Information Processing Standards (FIPS) code for each county, the county name, and a unique facility name. Each feature class (rmp, proc, and dest) is identical except for the facility names (i.e., Autauga County, Alabama has a facility name of ‘rmp_01001’ in the rmp feature class, a facility name of ‘proc_01001’ in the proc feature class, and a facility name of ‘dest_010001’ in the dest feature class. 
