@@ -5,3 +5,5 @@
 # [Documentation and Scenario Datasets](https://github.com/VolpeUSDOT/FTOT-Public/wiki/Documentation-and-Scenario-Datasets)
 
 # [FTOT Projects and Use Cases](https://github.com/VolpeUSDOT/FTOT-Public/wiki/FTOT-Projects-and-Use-Cases)
+
+# [FTOT Facility Location Data Tips and Resources](https://github.com/VolpeUSDOT/FTOT-Public/wiki/FTOT-Facility-Location-Data_Tips-And-Resources)
