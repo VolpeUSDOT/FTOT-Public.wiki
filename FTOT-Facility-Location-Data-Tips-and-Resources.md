@@ -15,7 +15,7 @@ ArcGIS Pro is a required dependency for running FTOT. While you are not required
 * Bureau of Transportation Statistics: https://data-usdot.opendata.arcgis.com/ Facility location information includes airports, ports, air-to-truck intermodal freight facilities, and other facilities.
 
 # Creating your Own Data
-
+The below section walks you through creating your own facility location data using the quick start county-based facility location data as a template.
 
 * Open ArcGIS Pro and create a blank map template, saving the project in a directory of your choice.   
 ## Building Facility Data from the Template Facilities
