@@ -4,8 +4,8 @@ As mentioned in the core FTOT Documentation, FTOT includes default facility loca
 
 # Existing Data
 * Any standard GIS-formatted point feature class (e.g. shapefile, file geodatabase, etc.) is acceptable. The key requirements are that 
-* * There be distinct feature classes for each FTOT facility type (e.g. raw material producers, processors, and ultimate destinations) and 
-* * The feature classes must contain a “facility_name” attribute populated with unique facility names for each facility. These facility names must be the same facility names represented in your commodity csvs. 
+  * There be distinct feature classes for each FTOT facility type (e.g. raw material producers, processors, and ultimate destinations) and 
+  * The feature classes must contain a “facility_name” attribute populated with unique facility names for each facility. These facility names must be the same facility names represented in your commodity csvs. 
 * In the likely event that the facility_name field name is not included with a pre-existing GIS feature class you are hoping to utilize, you can use ArcGIS Pro to [add a new field](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/add-field.htm) and then [calculate the contents of that new field based on another existing field](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-field.htm). Alternatively, you can rename an existing attribute to “facility_name” using the "[Alter Field](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/alter-field-properties.htm)" tool.
 
 # Common FTOT Facility GIS Data Sources
