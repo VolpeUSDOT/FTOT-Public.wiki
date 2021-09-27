@@ -13,6 +13,7 @@ ArcGIS Pro is a required dependency for running FTOT. While users are not requir
 # Potential FTOT Facility GIS Data Sources
 * U.S. Energy Information Administration: https://www.eia.gov/maps/layer_info-m.php Contains shapefiles with the locations of biodiesel plants, power plants, and other energy-related facilities
 * Bureau of Transportation Statistics: https://data-usdot.opendata.arcgis.com/ Facility location information includes airports, ports, air-to-truck intermodal freight facilities, and other facilities.
+* U.S. Environmental Protection Agency Facility Registry Data: https://www.epa.gov/frs/geospatial-data-download-service
 
 # Creating Custom Facility Location Data
 The below section walks the FTOT user through ArcGIS Pro functionality and tools that can help the user create custom facility location data using the quick start county-based facility location data as a template.
