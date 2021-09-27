@@ -11,9 +11,9 @@ ArcGIS Pro is a required dependency for running FTOT. While users are not requir
 * In the likely event that the facility_name field name is not included with a pre-existing GIS feature class you are hoping to utilize, you can use ArcGIS Pro to [add a new field](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/add-field.htm) and then [calculate the contents of that new field based on another existing field](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-field.htm). Alternatively, rename an existing attribute to “facility_name” using the "[Alter Field](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/alter-field-properties.htm)" tool.
 
 # Potential FTOT Facility GIS Data Sources
-* U.S. Energy Information Administration: https://www.eia.gov/maps/layer_info-m.php Contains shapefiles with the locations of biodiesel plants, power plants, and other energy-related facilities
-* Bureau of Transportation Statistics: https://data-usdot.opendata.arcgis.com/ Facility location information includes airports, ports, air-to-truck intermodal freight facilities, and other facilities.
-* U.S. Environmental Protection Agency Facility Registry Data: https://www.epa.gov/frs/geospatial-data-download-service
+* [U.S. Energy Information Administration](https://www.eia.gov/maps/layer_info-m.php): Contains shapefiles with the locations of biodiesel plants, power plants, and other energy-related facilities
+* [Bureau of Transportation Statistics](https://data-usdot.opendata.arcgis.com/): Facility location information includes airports, ports, air-to-truck intermodal freight facilities, and other facilities.
+* [U.S. Environmental Protection Agency Facility Registry Data](https://www.epa.gov/frs/geospatial-data-download-service)
 
 # Creating Custom Facility Location Data
 The below section walks the FTOT user through ArcGIS Pro functionality and tools that can help the user create custom facility location data using the quick start county-based facility location data as a template.
