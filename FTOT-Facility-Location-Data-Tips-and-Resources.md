@@ -1,4 +1,4 @@
-This section provides tips and resources for locating or preparing custom GIS-based facility location data for an FTOT analysis.
+This section provides tips and resources for locating alternative sources of FTOT facility location data or preparing custom GIS-based facility location data for an FTOT analysis.
 
 As mentioned in the core FTOT Documentation, FTOT includes default facility location data with point feature classes representing the geographic centroid of the most populated place in every US county. The below guidance is specific to leveraging other facility location data or creating your own custom facility location data-- either based on the default facility location data or built from scratch.
 
