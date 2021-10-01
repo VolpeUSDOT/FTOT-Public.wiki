@@ -2,7 +2,7 @@ This section provides tips and resources for locating alternative sources of FTO
 
 As mentioned in the core FTOT Documentation, FTOT includes default facility location data with point feature classes representing the geographic centroid of the most populated place in every US county. The below guidance is specific to leveraging other facility location data or creating your own custom facility location data-- either based on the default facility location data or built entirely from scratch.
 
-ArcGIS Pro is a required dependency for running FTOT. While users are not required to run ArcGIS Pro to undertake an FTOT analysis (FTOT automatically leverages its functionality in the background), it does provide additional GIS functionality which can help prepare FTOT inputs, plus analyze and visualize FTOT outputs. The below tips and resources reference ArcGIS Pro functionality and prior ArcGIS Pro experience is helpful but not required.
+ArcGIS Pro is a required dependency for running FTOT. While users are not required to run ArcGIS Pro to undertake an FTOT analysis (FTOT automatically leverages its functionality in the background), it does provide additional GIS functionality and a user interface which can help prepare FTOT inputs, plus analyze and visualize FTOT outputs. The below tips and resources reference ArcGIS Pro functionality. Prior ArcGIS Pro experience is helpful but not required.
 
 # Finding Existing Facility Location Data
 * Any standard GIS-formatted point feature class (e.g. shapefile, file geodatabase, etc.) is acceptable. The key requirements are that:
