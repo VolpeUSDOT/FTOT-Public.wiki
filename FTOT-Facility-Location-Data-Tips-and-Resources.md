@@ -5,9 +5,9 @@ As mentioned in the core FTOT Documentation, FTOT includes default facility loca
 ArcGIS Pro is a required dependency for running FTOT. While users are not required to run ArcGIS Pro to undertake an FTOT analysis (FTOT automatically leverages its functionality in the background), it does provide additional GIS functionality and a user interface which can help prepare FTOT inputs, plus analyze and visualize FTOT outputs. The below tips and resources reference ArcGIS Pro functionality. Prior ArcGIS Pro experience is helpful but not required.
 
 # Finding Existing Facility Location Data
-* Any standard GIS-formatted point feature class (e.g. shapefile, file geodatabase, etc.) is acceptable. The key requirements are that:
-  * There should be distinct feature classes representing each FTOT facility type (e.g. raw material producers, processors, and ultimate destinations).
-  * The feature classes must contain a “facility_name” attribute populated with unique facility names for each facility. Facility names cannot repeat across the FTOT scenario. These facility names must be the same facility names represented in the scenario's commodity csv's. 
+* Any standard GIS-formatted point feature class (e.g., shapefile, file geodatabase, etc.) is acceptable. The key requirements are that:
+  * There should be distinct feature classes representing each FTOT facility type (e.g., raw material producers, processors, and ultimate destinations).
+  * The feature classes must contain a “Facility_Name” attribute populated with unique facility names for each facility. Facility names cannot repeat across the FTOT scenario. These facility names must be the same facility names represented in the scenario's commodity csv's. 
 * In the likely event that the "facility_name" field name is not included with a pre-existing GIS feature class that you would like to leverage, use ArcGIS Pro to [add a new field](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/add-field.htm) and then [calculate the contents of that new field based on another existing field](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-field.htm). Alternatively, rename an existing attribute to “facility_name” using the "[Alter Field](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/alter-field-properties.htm)" tool.
 
 # Potential FTOT Facility GIS Data Sources
