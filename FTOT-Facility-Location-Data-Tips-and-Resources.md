@@ -17,7 +17,7 @@ ArcGIS Pro is a required dependency for running FTOT. While users are not requir
 * Have another suggestion of an existing facility location resource to add to this list? Contact our project team or create a GitHub issue!
 
 # Creating Custom Facility Location Data
-In some cases, existing GIS-based facility location data relevant to an FTOT scenario may not already exist. The below section walks the FTOT user through ArcGIS Pro functionality and workflows that help the user build custom facility location data.
+In some cases, existing GIS-based facility location data relevant to an FTOT scenario may not already exist. The sections below walk the FTOT user through ArcGIS Pro functionality and workflows that help the user build custom facility location data.
 
 ## Accessing and Viewing the Template Facility Location Data in ArcGIS Pro
 * As mentioned above, FTOT comes with a template facility location geodatabase prepopulated with the populated place centroids of every US county (the point representing each county is placed at the geographic center of the place with the highest population in each county). Users who installed FTOT in the default location can find it in C:\FTOT\scenarios\quick_start\input_data\facilities.gdb
