@@ -62,7 +62,16 @@ Inside the scenarios folder should be a common_data folder along with a director
 
 Tableau dashboard outputs will not be fully functional until you have installed Tableau or Tableau Reader. If Tableau is not available at your organization, install the free software, Tableau Reader, downloaded from here: https://www.tableau.com/products/reader.  To install the software, follow the prompted instructions.  (NOTE:  If you already have Tableau Desktop v2019.2 or higher installed then you can skip this step).
 
+#### Resolving dashboard display issues
+
+Some users may notice display issues in FTOT's Tableau outputs where dashboard text is too big or disappears altogether. Try the following steps to resolve display issues:
+- Go to the folder that contains the tableau.exe file. This file is located in a folder like C:\Program Files\Tableau\Tableau 2020.3\bin.
+- Right-click on tableau.exe, open “Properties”, and go to the “Compatibility” tab.
+- Click the “Change high DPI settings” button
+- Check the box to override high DPI scaling behavior. Set the “Scaling performed by” drop-down box to “System”.
+- Restart the computer to ensure settings update.
 
 ## Getting Going with FTOT
 
 At this point, you can verify that FTOT is fully functional by running one of the pre-built quick start scenarios (for detailed instructions, consult the quick start documentation within the C:/FTOT/Documentation folder). Alternatively, consult the full FTOT documentation (also within C:/FTOT/Documentation) to dive directly into FTOT and building your own scenarios. Specific workflows and strategies to help build your own GIS-based FTOT facility location data are available here: https://github.com/VolpeUSDOT/FTOT-Public/wiki/FTOT-Facility-Location-Data-Tips-and-Resources
+
