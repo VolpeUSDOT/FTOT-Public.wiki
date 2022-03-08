@@ -25,7 +25,7 @@ Listed below are just a few tools to update scenario files:
 * **Text editor.** You can use any text editor, such as Windows Notepad, to directly edit XML element values (e.g., file paths).
 * **BeyondCompare.** Using the [BeyondCompare](https://www.scootersoftware.com/) application, you can "copy section to right/left" using arrows in the side bar and highlight differences in text (red lines) and in spacing (purple lines). Make sure to separate out distinct sections before copying over to avoid unintentional overwriting. Note: Requires a paid license after a trial period.
 * **FTOT Tools.** The XML tool in ftot_tools.py can create a new, blank scenario XML or add missing elements to an existing XML. Make sure to manually check all element values if using this tool. See the FTOT documentation for guidance on running FTOT Tools.
-* **Visual Studio.** In Visual Studio, go to Tools > Command Line > Developer Command Prompt, and in the window that appears enter `devenv.exe /diff list1.txt list2.txt` replacing list1.txt and list2.txt with the XML or other files you wish to compare. You can drag and drop files to paste in the full file path. A comparison window will open in Visual Studio. See a related Stack Exchange post here.
+* **Visual Studio.** In Visual Studio, go to Tools > Command Line > Developer Command Prompt, and in the window that appears enter `devenv.exe /diff list1.txt list2.txt` replacing list1.txt and list2.txt with the XML or other files you wish to compare. You can drag and drop files to paste in the full file path. A comparison window will open in Visual Studio. See a related Stack Exchange post [here](https://stackoverflow.com/questions/13752998/compare-two-files-in-visual-studio).
 
 # Checklist of Items to Update
 **Batch file**
