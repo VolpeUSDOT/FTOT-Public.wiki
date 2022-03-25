@@ -10,7 +10,7 @@ Note that for pipeline, the process is somewhat more complicated—feel free to 
 
 3. Once you have opened your desired mode’s GIS feature class, use your GIS program’s functionality to digitize new segments where necessary. When adding new segments, use your GIS to draw a new connection between an origin and destination. For guidance on creating polyline features in ArcGIS Pro, refer [here](https://pro.arcgis.com/en/pro-app/latest/help/editing/create-polyline-features.htm). For road, rail, and water, ensure that any new segments are [snapped](https://pro.arcgis.com/en/pro-app/latest/help/editing/snap-while-creating-geometry.htm)into the existing network. You will also need to [split](https://pro.arcgis.com/en/pro-app/latest/help/editing/split-a-feature.htm)the existing network at any new connections that are made. If you do not split existing segments where your new segments enter the existing network, they will be unreachable from the rest of the network, and therefore not usable in any of your scenarios.
 
-**Note for pipeline only:** make sure to start drawing at the origin and end at the destination of a particular pipeline movement—the order matters).
+**PIPELINE NOTE ONLY:** make sure to start drawing at the origin and end at the destination of a particular pipeline movement—the order matters).
  
 4. Once you have completed generating your new feature geometry, you will need to turn your attention to attributes. Examine the mode feature class’s included attributes to get familiar with how the feature class is setup. Attributes for each feature class include the following:
 
