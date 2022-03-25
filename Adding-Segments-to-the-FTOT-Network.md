@@ -4,12 +4,13 @@ Note that for pipeline, the process is somewhat more complicated—feel free to 
 
 1. Make a copy of the default FTOT multimodal network geodatabase (C:/FTOT/scenarios/common_data/networks/Public_Intermodal_Network_2010_3.gdb). You can save it the same directory, but make sure to rename it to distinguish it from the default network. 
 2. Open your GIS software of choice (e.g., ArcGIS Pro) and navigate to the local copy of the default network’s geodatabase. Identify the mode for which you wish to add additional network segments (road, rail, water, crude pipeline or petroleum product pipeline). If not pipeline, finding the right feature class to modify is simple—choose the ‘road’, ‘rail’ or ‘water’ feature class and add it to an existing map. If pipeline, read the following note.
-PIPELINE NOTE ONLY: There are three pipeline feature classes provided for both crude oil and petroleum products. The reason for the complexity is due to the unique nature of the pipeline network—unlike the other modes—FTOT limits possible movements along the pipeline to known tariffs (specific origin-destination movements) and does not allow commodities to flow freely on or off the network like other modes. To help enforce that restriction, FTOT utilizes three different feature classes for each commodity. Section 3.2 of the FTOT documentation provides a brief description of how each differs. However, the main takeaway is that once you determine the commodity you are utilizing (crude or petroleum product), you will need to focus on the feature class ending in “trf_rts”.  The FTOT team currently does not support the modification of the other two pairs of feature classes (pipeline_crude and pipeline_crude_trf_sgmts / pipeline_prod and pipeline_prod_trf_sgmnts), which are only utilized in capacity-constrained scenarios. As a result, we only recommend adding additional pipeline segments to the FTOT network in scenarios where the capacity constraint and background flows are disabled.
+
+**PIPELINE NOTE ONLY:** There are three pipeline feature classes provided for both crude oil and petroleum products. The reason for the complexity is due to the unique nature of the pipeline network—unlike the other modes—FTOT limits possible movements along the pipeline to known tariffs (specific origin-destination movements) and does not allow commodities to flow freely on or off the network like other modes. To help enforce that restriction, FTOT utilizes three different feature classes for each commodity. Section 3.2 of the FTOT documentation provides a brief description of how each differs. However, the main takeaway is that once you determine the commodity you are utilizing (crude or petroleum product), you will need to focus on the feature class ending in “trf_rts”.  The FTOT team currently does not support the modification of the other two pairs of feature classes (pipeline_crude and pipeline_crude_trf_sgmts / pipeline_prod and pipeline_prod_trf_sgmnts), which are only utilized in capacity-constrained scenarios. As a result, we only recommend adding additional pipeline segments to the FTOT network in scenarios where the capacity constraint and background flows are disabled.
 3. Once you have opened your desired mode’s GIS feature class, use your GIS program’s functionality to digitize new segments where necessary. When adding new segments, use your GIS to draw a new connection between an origin and destination. For guidance on creating polyline features in ArcGIS Pro, refer to https://pro.arcgis.com/en/pro-app/latest/help/editing/create-polyline-features.htm For road, rail, and water, ensure that any new segments are snapped into the existing network. https://pro.arcgis.com/en/pro-app/latest/help/editing/snap-while-creating-geometry.htm You will also need to split the existing network at any new connections that are made (https://pro.arcgis.com/en/pro-app/latest/help/editing/split-a-feature.htm). If you do not split existing segments where your new segments enter the existing network, they will be unreachable from the rest of the network, and therefore not usable in any of your scenarios.
-Note for pipeline connections only: make sure to start drawing at the origin and end at the destination of a particular pipeline movement—the order matters). 
+**Note for pipeline only:** make sure to start drawing at the origin and end at the destination of a particular pipeline movement—the order matters). 
 4. Once you have completed generating your new feature geometry, you will need to turn your attention to attributes. Examine the mode feature class’s included attributes to get familiar with how the feature class is setup. Attributes for each feature class include the following:
 
-For road, attributes that must be populated include:
+### For road, attributes that must be populated include:
 * FCLASS (Functional Class--using the FHWA approved Functional Classification System: https://www.fhwa.dot.gov/policyinformation/hpms/fieldmanual/page04.cfm#toc248828519  
 * URBAN_CODE (U.S. Census Urban Area Code https://www.fhwa.dot.gov/policyinformation/hpms/fieldmanual/page04.cfm#toc249159687 ) If in doubt, simply utilize the same urban code that is entered for existing road segments in the surrounding area. This attribute is necessary in order to determine whether the roadway is classified as urban or rural, which impacts emissions reporting.
 * Artificial—should be set to 0 for all added segments.
@@ -18,7 +19,7 @@ For road, attributes that must be populated include:
 * Additionally, volume, capacity, and VCR (volume capacity ratio) must be populated if capacity or background flows are enabled. Volume and capacity must be entered in terms of vehicles per day and volume capacity ratio simply needs to be entered as volume divided by capacity.
 * All other attributes are optional.
 
-For rail, attributes that must be populated include:
+### For rail, attributes that must be populated include:
 * Density_Code: Valid values include any number from 3 to 7. A higher number will mean FTOT will prioritize flows. Density codes for the public network are based on the following rules:
 -Density Code 7—STRACNET—Strategic Rail Corridor Network (Class 1 Ownership)
 -Density Code 6—Other STRACNET (non-Class 1 Ownership)
@@ -30,13 +31,15 @@ For rail, attributes that must be populated include:
 * MILES—select any new or modified rail segments (including any segments that you split in order to connect in new rail segments) and use the calculate geometry tool to calculate the mileage of each rail segment. https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-geometry-attributes.htm 
 * Additionally, capacity must be populated if you plan to use the network for capacitated scenarios. Capacity must be entered in terms of train cars per day. (The public FTOT network does not have background flow data available—therefore, the volume and VCR fields for new segments can be left blank.)
 * All other attributes are optional.
-For water, attributes that must be populated include:
+
+### For water, attributes that must be populated include:
 * TOT_UP_DWN (the tonnage of any freight that flows on the segment)—this data is populated in other segments by the USACE National Waterway Network and can be estimated or based on nearby segments.
 * Artificial—should be set to 0 for all added segments.
 * MODE_TYPE—should be set to ‘water’.
 * MILES—select any new or modified water segments (including any segments that you split in order to connect in new water segments) and use the calculate geometry tool to calculate the mileage of each water segment. https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-geometry-attributes.htm 
 * All other attributes are optional.
-For pipeline, attributes that must be populated include 
+
+### For pipeline, attributes that must be populated include:
 * Base_rate (this is the cost to flow this particular movement in cents per barrel)
 * Tariff_ID (sequential unique number—use any number that is not already used)
 * Artificial—should be set to 0 for all added segments.
