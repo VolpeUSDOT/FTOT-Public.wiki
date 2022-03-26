@@ -19,7 +19,7 @@ Note that for pipeline, the process is somewhat more complicated—feel free to 
 * URBAN_CODE (U.S. Census Urban Area Code-- more information available [here](https://www.fhwa.dot.gov/policyinformation/hpms/fieldmanual/page04.cfm#toc249159687)) When in doubt, simply utilize the same urban code that is entered for existing road segments in the surrounding area. This attribute is necessary in order to determine whether the roadway is classified as urban or rural, which impacts emissions reporting.
 * Artificial— should be set to 0 for all added segments.
 * MODE_TYPE— should be set to ‘road’.
-* MILES— select any new or modified road segments (including any segments that you split in order to connect in new road segments) and use the [Calculate Geometry] (https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-geometry-attributes.htm) tool to calculate the mileage of each road segment.
+* MILES— select any new or modified road segments (including any segments that you split in order to connect in new road segments) and use the [Calculate Geometry](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-geometry-attributes.htm) tool to calculate the mileage of each road segment.
 * Additionally, volume, capacity, and VCR (volume capacity ratio) must be populated if capacity or background flows are enabled. Volume and capacity must be entered in terms of vehicles per day and volume capacity ratio simply needs to be entered as volume divided by capacity.
 * All other attributes are optional.
 
@@ -32,7 +32,7 @@ Note that for pipeline, the process is somewhat more complicated—feel free to 
 -Density Code 3—Non-Class 1 (non-STRACNET)
 * Artificial— should be set to 0 for all added segments.
 * MODE_TYPE— should be set to ‘rail’.
-* MILES— select any new or modified rail segments (including any segments that you split in order to connect in new rail segments) and use the [Calculate Geometry] (https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-geometry-attributes.htm) tool to calculate the mileage of each rail segment.
+* MILES— select any new or modified rail segments (including any segments that you split in order to connect in new rail segments) and use the [Calculate Geometry](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-geometry-attributes.htm) tool to calculate the mileage of each rail segment.
 * Additionally, capacity must be populated if you plan to use the network for capacitated scenarios. Capacity must be entered in terms of train cars per day. (The public FTOT network does not have background flow data available— therefore, the volume and VCR fields for new segments can be left blank.)
 * All other attributes are optional.
 
@@ -40,7 +40,7 @@ Note that for pipeline, the process is somewhat more complicated—feel free to 
 * TOT_UP_DWN (the tonnage of any freight that flows on the segment)— this data is populated in other segments by the USACE National Waterway Network and can be estimated or based on nearby segments.
 * Artificial— should be set to 0 for all added segments.
 * MODE_TYPE— should be set to ‘water’.
-* MILES— select any new or modified water segments (including any segments that you split in order to connect in new water segments) and use the [Calculate Geometry] (https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-geometry-attributes.htm) tool to calculate the mileage of each water segment.
+* MILES— select any new or modified water segments (including any segments that you split in order to connect in new water segments) and use the [Calculate Geometry](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-geometry-attributes.htm) tool to calculate the mileage of each water segment.
 * All other attributes are optional.
 
 ### For pipeline, attributes that must be populated include:
@@ -49,7 +49,7 @@ Note that for pipeline, the process is somewhat more complicated—feel free to 
 * Artificial— should be set to 0 for all added segments.
 * Commodity- (‘Crude Oil’ or ‘Petroleum Products’ depending on the commodity)
 * MODE_TYPE—should be set to ‘pipeline_crude_trf_rts’ or ‘pipeline_prod_trf_rts’ depending on the commodity.
-* MILES— select any new or modified pipeline segments (including any segments that you split in order to connect in new pipeline segments) and use the [Calculate Geometry] (https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-geometry-attributes.htm) tool to calculate the mileage of each pipeline segment.
+* MILES— select any new or modified pipeline segments (including any segments that you split in order to connect in new pipeline segments) and use the [Calculate Geometry](https://pro.arcgis.com/en/pro-app/latest/tool-reference/data-management/calculate-geometry-attributes.htm) tool to calculate the mileage of each pipeline segment.
 * All other attributes are optional.
 
 Following Steps 1-4 above will allow scenarios to utilize these new segments— except in cases where these new segments need to be directly connected to existing intermodal facilities (e.g. to allow for multimodal movements). For enabling multimodal movements with these new segments, continue on with steps 5-6 below. Otherwise, skip to Step 7.
