@@ -8,4 +8,6 @@
 
 # [FTOT Facility Location Data Tips and Resources](https://github.com/VolpeUSDOT/FTOT-Public/wiki/FTOT-Facility-Location-Data-Tips-And-Resources)
 
+# [Adding Segments to the FTOT Network](https://github.com/VolpeUSDOT/FTOT-Public/wiki/Adding-Segments-to-the-FTOT-Network)
+
 # [Guidance on Creating New Scenarios](https://github.com/VolpeUSDOT/FTOT-Public/wiki/Guidance-on-Creating-New-Scenarios)
