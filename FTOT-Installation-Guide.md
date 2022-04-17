@@ -30,7 +30,7 @@ While FTOT will function with any license-level of ArcGIS Pro (Basic, Standard, 
 
 3. Unzip the contents into the following directory: C:\FTOT 
 * Note: _on some systems the FTOT directory may need to be renamed from FTOT-Public-Master_.
-* Ensure that the first layer inside C:\FTOT includes a subfolder called "program", a file named "simple_setup.bat", and two additional files named ".gitignore" and ".gitattribute" among other individual files. The contents may need to be moved into this configuration if they did not unzip this way automatically.
+* Ensure that the first layer inside C:\FTOT includes a subfolder called "program", a file named "simple_setup.bat", and two additional files named ".gitignore" and ".gitattributes" among other individual files. The contents may need to be moved into this configuration if they did not unzip this way automatically.
 
 ![ftot_dir](https://user-images.githubusercontent.com/65978091/108519340-87dd7d80-7297-11eb-8887-71676707e87b.jpg)
 
